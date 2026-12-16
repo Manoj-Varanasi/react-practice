@@ -20,9 +20,10 @@ import "./index.css";
 // import Pagination from "./pagination";
 // import Clock from "./clock";
 // import CountDown from "./countDown";
-import DynamicDropdown from "./dynamicDropdown";
+// import DynamicDropdown from "./dynamicDropdown";
+import RandomNumber from "./randomNumber";
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <DynamicDropdown />
+    <RandomNumber />
   </StrictMode>,
 );
