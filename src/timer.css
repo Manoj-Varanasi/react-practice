@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.timer-app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.timer-app.dark {
+  background: #111827;
+  color: #f9fafb;
+}
+
+.timer-app.light {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.timer-card {
+  width: 380px;
+  padding: 45px 35px;
+  border-radius: 20px;
+  text-align: center;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dark .timer-card {
+  background: #1f2937;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.light .timer-card {
+  background: white;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.timer-title {
+  font-size: 22px;
+  letter-spacing: 4px;
+  margin-bottom: 35px;
+}
+
+.timer-display {
+  font-size: 65px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  margin-bottom: 35px;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.control-btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.control-btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+.primary-btn {
+  background: #6366f1;
+  color: white;
+}
+
+.secondary-btn {
+  background: #6b7280;
+  color: white;
+}

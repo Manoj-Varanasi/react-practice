@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.game-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+  font-family: "Segoe UI", sans-serif;
+  padding: 20px;
+}
+
+.game-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 35px;
+  background: white;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.game-card h1 {
+  color: #334155;
+  margin-bottom: 12px;
+}
+
+.game-description {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.score {
+  font-size: 18px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 25px;
+}
+
+.score span {
+  color: #16a34a;
+}
+
+.cloud-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.cloud {
+  height: 75px;
+  border: 2px solid #bfdbfe;
+  border-radius: 16px;
+  background: #eff6ff;
+  font-size: 35px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cloud:hover {
+  transform: translateY(-5px);
+  background: #dbeafe;
+}
+
+.restart-btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.restart-btn:hover {
+  background: #4338ca;
+}
+
+@media (max-width: 450px) {
+  .game-card {
+    padding: 20px;
+  }
+
+  .cloud-grid {
+    gap: 8px;
+  }
+
+  .cloud {
+    height: 60px;
+    font-size: 28px;
+  }
+}
