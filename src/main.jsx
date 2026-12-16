@@ -19,9 +19,10 @@ import "./index.css";
 // import UserProfile from "./userProfile";
 // import Pagination from "./pagination";
 // import Clock from "./clock";
-import CountDown from "./countDown";
+// import CountDown from "./countDown";
+import DynamicDropdown from "./dynamicDropdown";
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <CountDown />
+    <DynamicDropdown />
   </StrictMode>,
 );
