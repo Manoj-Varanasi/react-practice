@@ -21,9 +21,10 @@ import "./index.css";
 // import Clock from "./clock";
 // import CountDown from "./countDown";
 // import DynamicDropdown from "./dynamicDropdown";
-import RandomNumber from "./randomNumber";
+import ExpenseCategory from "./expenseCategory";
+// import RandomNumber from "./randomNumber";
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <RandomNumber />
+    <ExpenseCategory />
   </StrictMode>,
 );
