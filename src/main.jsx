@@ -5,7 +5,7 @@ import "./index.css";
 // import Todo from "./todo.jsx";
 // import Timer from "./timer.jsx";
 // import MovieApplication from "./movieApplication";
-// import Faqs from "./faqs";
+import Faqs from "./faqs";
 // import InputLength from './inputLength'
 // import Counter from "./counter";
 // import FiveStar from "./fiveStar";
@@ -21,10 +21,10 @@ import "./index.css";
 // import Clock from "./clock";
 // import CountDown from "./countDown";
 // import DynamicDropdown from "./dynamicDropdown";
-import ExpenseCategory from "./expenseCategory";
+// import ExpenseCategory from "./expenseCategory";
 // import RandomNumber from "./randomNumber";
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <ExpenseCategory />
+    <Faqs />
   </StrictMode>,
 );

@@ -31,16 +31,11 @@ const Faqs = () => {
         if (id === openId) {
           return (
             <div>
-              <h3>{each.question}</h3>
+              <h3 onClick={() => setOpenId(null)}>{each.question}</h3>
               <p>{each.answer}</p>
             </div>
           );
-        } else
-          return (
-            <h5 onClick={() => setOpenId(openId === id ? null : id)}>
-              {each.question}
-            </h5>
-          );
+        } else return <h5 onClick={() => setOpenId(id)}>{each.question}</h5>;
       })}
     </div>
   );
